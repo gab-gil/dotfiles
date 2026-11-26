@@ -7,108 +7,76 @@
 -- MONITORS
 
 hl.monitor({
-    output   = "DP-4",
-    mode     = "1920x1080",
-    position = "0x0",
-    scale    = 1,
+	output = "DP-4",
+	mode = "1920x1080",
+	position = "0x0",
+	scale = 1,
 })
 
 hl.monitor({
-    output   = "DP-5",
-    mode     = "1920x1080",
-    position = "0x0",
-    scale    = 1,
+	output = "DP-5",
+	mode = "1920x1080",
+	position = "0x0",
+	scale = 1,
 })
 
 hl.monitor({
-    output   = "DP-6",
-    mode     = "1920x1080",
-    position = "1920x0",
-    scale    = 1,
+	output = "DP-6",
+	mode = "1920x1080",
+	position = "1920x0",
+	scale = 1,
 })
 
 hl.monitor({
-    output   = "DP-8",
-    mode     = "1920x1080",
-    position = "1920x0",
-    scale    = 1,
+	output = "DP-8",
+	mode = "1920x1080",
+	position = "1920x0",
+	scale = 1,
 })
 
 hl.monitor({
-    output   = "eDP-1",
-    mode     = "1920x1200",
-    position = "3840x0",
-    scale    = 1,
+	output = "eDP-1",
+	mode = "1920x1200",
+	position = "3840x0",
+	scale = 1,
 })
 
 -- WORKSPACES
 
 hl.workspace_rule({
-    workspace = 10,
-    monitor = "eDP-1",
-    default = true,
+	workspace = 10,
+	monitor = "eDP-1",
+	default = true,
 })
 
 hl.workspace_rule({
-    workspace = 1,
-    monitor = "DP-4",
-    default = true,
+	workspace = 1,
+	monitor = "DP-4",
+	default = true,
 })
 
 hl.workspace_rule({
-    workspace = 2,
-    monitor = "DP-6",
-    default = true,
+	workspace = 2,
+	monitor = "DP-6",
+	default = true,
 })
 
 hl.workspace_rule({
-    workspace = 3,
-    monitor = "DP-6",
+	workspace = 3,
+	monitor = "DP-6",
 })
 
 hl.workspace_rule({
-    workspace = 4,
-    monitor = "DP-6",
+	workspace = 4,
+	monitor = "DP-6",
 })
 
 hl.workspace_rule({
-    workspace = 5,
-    monitor = "DP-6",
+	workspace = 5,
+	monitor = "DP-6",
 })
 
 hl.workspace_rule({
-    workspace = 6,
-    monitor = "DP-6",
-})
-
-hl.workspace_rule({
-    workspace = 1,
-    monitor = "DP-5",
-    default = true,
-})
-
-hl.workspace_rule({
-    workspace = 2,
-    monitor = "DP-8",
-    default = true,
-})
-
-hl.workspace_rule({
-    workspace = 3,
-    monitor = "DP-8",
-})
-
-hl.workspace_rule({
-    workspace = 4,
-    monitor = "DP-8",
-})
-
-hl.workspace_rule({
-    workspace = 5,
-    monitor = "DP-8",
-})
-
-hl.workspace_rule({
-    workspace = 6,
-    monitor = "DP-8",
+	workspace = 6,
+	monitor = "DP-6",
 })

@@ -23,6 +23,11 @@ return {
           },
         },
       }
+      opts.servers.tinymist = {
+        settings = {
+          fontPaths = { vim.fn.getcwd() .. "/assets/fonts" },
+        },
+      }
       return opts
     end,
   },
